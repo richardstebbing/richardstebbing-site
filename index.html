@@ -13,7 +13,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Avenir Next"
 main{align-self:center;padding:48px max(8vw,24px)}
 h1{margin:0;font:400 clamp(36px,7vw,52px)/1.08 "Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif}
 p{margin:14px 0 0;font-size:19px}
+ul+p{margin-top:32px}
 ul{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 32px;color:var(--soft)}
+a{color:var(--ink);text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:5px}
+a:hover{text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
 footer{color:var(--soft);font-size:14px}
 footer small{display:block;font-size:inherit;padding:0 max(8vw,24px) 24px}
 svg{display:block;width:100%;height:clamp(90px,18vh,170px)}
@@ -29,6 +33,7 @@ path{vector-effect:non-scaling-stroke}
     <li>Data</li>
     <li>Events</li>
   </ul>
+  <p><a href="https://www.linkedin.com/in/richardstebbing/" rel="me">LinkedIn</a></p>
 </main>
 <footer>
   <small>© 2026 Richard Stebbing</small>
